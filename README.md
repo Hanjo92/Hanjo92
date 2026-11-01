@@ -68,6 +68,7 @@
 
 | Project | Focus | Stack |
 | --- | --- | --- |
+| **[GameTool](https://github.com/Hanjo92/GameTool)** | Local-first game UI and effects editor with MCP support and standalone code generation | TypeScript · Flutter · Phaser · Three.js |
 | **[unity-mcp-ui-layout](https://github.com/Hanjo92/unity-mcp-ui-layout)** | Agent-ready Unity UI layout skill and prompt pack | Unity · MCP · Shell |
 | **[Context-LSP](https://github.com/Hanjo92/Context-LSP)** | Repo-aware context retrieval and guardrails for AI coding workflows | JavaScript · CLI · Codex |
 | **[HyperCasualModules](https://github.com/Hanjo92/HyperCasualModules)** | Reusable Unity 6 modules, LiveOps systems, and procedural puzzle gameplay | Unity · C# · UPM |
