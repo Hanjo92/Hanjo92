@@ -56,11 +56,12 @@
 
 | App | What it does | Platform |
 | --- | --- | --- |
+| **[같은 날의 감정사](https://apps.apple.com/kr/app/%EA%B0%99%EC%9D%80-%EB%82%A0%EC%9D%98-%EA%B0%90%EC%A0%95%EC%82%AC/id6827450829)** | A 3D antique-appraisal mystery: inspect objects against a catalog, spot anomalies, and break a repeating week. Offline, with no ads, purchases, or login. | iPhone & iPad · iOS 15+ · Games |
 | **[Duskore Sudoku](https://apps.apple.com/kr/app/duskore-sudoku/id6812667645)** | Classic 9×9 Sudoku with four difficulty levels, pencil notes, undo, hints, and locally saved progress. | iPhone · iOS 15+ · Games |
 | **[Duskore Hexa Merge](https://apps.apple.com/kr/app/duskore-hexa-merge/id6806908222)** | A honeycomb number puzzle with matching-tile merges, scoring cascades, and Game Center leaderboards. | iPhone · iOS 15+ · Games |
 | **[Mikuji](https://apps.apple.com/kr/app/mikuji/id6806953653)** | A shrine-inspired, local-first space for writing down a thought, tying it away, and revisiting it later, with optional cloud sync. | iPhone · iOS 15+ · Lifestyle |
 | **[receipt - 영수증 가계부](https://apps.apple.com/kr/app/receipt-%EC%98%81%EC%88%98%EC%A6%9D-%EA%B0%80%EA%B3%84%EB%B6%80/id6802234783)** | A privacy-first expense tracker with on-device receipt scanning, editable line items, statistics, and CSV export. | iPhone · iOS 18+ · Finance |
-| **[일본어 쓰기장](https://apps.apple.com/kr/app/%EC%9D%BC%EB%B3%B8%EC%96%B4-%EC%93%B0%EA%B8%B0%EC%9E%A5/id6768285000)** | Handwriting practice for hiragana, katakana, words, and sentences, with custom word lists, Anki vocabulary import, smart review, and iCloud sync. | iPhone & iPad · iOS 16+ · Education |
+| **[일본어 쓰기장](https://apps.apple.com/kr/app/%EC%9D%BC%EB%B3%B8%EC%96%B4-%EC%93%B0%EA%B8%B0%EC%9E%A5/id6768285000)** | Handwriting practice for hiragana, katakana, words, and sentences, with custom word lists, theme colors, and on-device progress. | iPhone & iPad · iOS 16+ · Education |
 
 <p align="right"><a href="https://apps.apple.com/kr/developer/seunghu-song/id1896557110">View all apps on the App Store →</a></p>
 
